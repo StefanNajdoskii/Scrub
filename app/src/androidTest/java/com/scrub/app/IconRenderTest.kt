@@ -34,7 +34,7 @@ class IconRenderTest {
         // Row 1: full color, rows 2-3: themed (monochrome) on light and dark
         val sheet = Bitmap.createBitmap(gap + (size + gap) * masks.size, gap + (size + gap) * 3, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(sheet)
-        canvas.drawColor(Color.rgb(200, 200, 200))
+        canvas.drawColor(Color.rgb(200, 200, 200))  
 
         masks.forEachIndexed { i, mask ->
             for (row in 0 until 3) {
@@ -74,9 +74,9 @@ class IconRenderTest {
 
     /** Superellipse |x|^4 + |y|^4 = 1. */
     private fun squircle(s: Float) = Path().apply {
-        val r = s / 2
-        for (i in 0..360) {
-            val t = Math.toRadians(i.toDouble())
+        val r = s / 2 
+        for (i in 0..360) { 
+            val t = Math.toRadians(i.toDouble()) 
             val c = cos(t); val sn = sin(t)
             val x = r + r * sign(c) * abs(c).pow(0.5)
             val y = r + r * sign(sn) * abs(sn).pow(0.5)
