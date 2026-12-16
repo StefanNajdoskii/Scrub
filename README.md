@@ -25,7 +25,7 @@ The only thing that goes online is signing in to your account (Firebase Authenti
 Fingerprints are cached in `faces.bin`, so later scans only process new photos.
 
 ## Privacy
-
+You want it? You merge it.
 - Internet is used **only** for Firebase Authentication (and to show your Google profile photo),
   and only if you choose to sign in.
 - Photos, face fingerprints (`faces.bin`) and Hidden photos are never uploaded or synced.
